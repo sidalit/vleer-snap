@@ -53,8 +53,10 @@ parts:
       - pkg-config
       - cmake
       - libasound2-dev
+      - libclang-dev
       - libfontconfig1-dev
       - libfreetype-dev
+      - libpipewire-0.3-dev
       - libx11-dev
       - libxcb1-dev
       - libxcursor-dev
