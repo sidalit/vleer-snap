@@ -1,15 +1,15 @@
 name: vleer
 base: core26
-version: git-a3188f7
+version: '0.2.1'
 title: Vleer
 icon: snap/gui/vleer.png
 summary: Native music player with a local library, lyrics and equalizer
 description: |
   Play your local music with Vleer, a native music player with a folder
   scanner, automatic metadata and artwork, lyrics, ReplayGain and a
-  parametric equalizer. This snap packages an upstream development snapshot.
+  parametric equalizer.
 license: AGPL-3.0-only
-grade: devel
+grade: stable
 confinement: strict
 website: https://vleer.app
 source-code:
@@ -43,7 +43,7 @@ parts:
   vleer:
     plugin: rust
     source: https://github.com/vleerapp/vleer.git
-    source-commit: a3188f7f843bbd9faf6cbe43c05d7546e672be30
+    source-tag: v$SNAPCRAFT_PROJECT_VERSION
     source-depth: 1
     rust-channel: stable
     build-environment:

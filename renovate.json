@@ -5,7 +5,7 @@
   "packageRules": [
     {
       "matchDepNames": ["upstream"],
-      "enabled": false
+      "overridePackageName": "vleerapp/vleer"
     }
   ]
 }

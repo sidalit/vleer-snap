@@ -14,7 +14,7 @@
 
 [Getting Started](#getting-started) · [Configure](#configure) · [Limitations](#limitations) · [Build](#build) · [Support](#support) · [License](#license)
 
-Unofficial snap packaging for [Vleer](https://github.com/vleerapp/vleer), a native local music player. This is a development snapshot.
+Unofficial snap packaging for [Vleer](https://github.com/vleerapp/vleer), a native local music player.
 
 </div>
 
@@ -25,7 +25,7 @@ Unofficial snap packaging for [Vleer](https://github.com/vleerapp/vleer), a nati
 <a href="https://snapcraft.io/vleer"><img alt="Get it from the Snap Store" src="https://snapcraft.io/en/dark/install.svg" width="180"></a>
 
 ```bash
-sudo snap install vleer --edge
+sudo snap install vleer
 vleer
 ```
 
@@ -43,7 +43,7 @@ Library data and caches stay in `~/snap/vleer/common/` between updates.
 
 ## Limitations
 
-- Upstream has no releases yet; only the edge channel is published. Roadmap streaming services are not implemented yet.
+- Roadmap streaming services are not implemented yet.
 - Last.fm requires upstream's private build credentials and is unavailable in this build. Discord Rich Presence cannot reach a host Discord installation.
 - Settings from a native installation are not imported automatically. Updates are managed by snapd.
 
