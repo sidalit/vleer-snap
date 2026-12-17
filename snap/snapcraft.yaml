@@ -32,7 +32,8 @@ apps:
   vleer:
     command: bin/vleer-launch
     extensions: [gnome]
-    slots: [mpris]
+    slots:
+      - mpris
     plugs:
       - audio-playback
       - home
