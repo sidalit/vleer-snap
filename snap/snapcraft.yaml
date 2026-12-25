@@ -5,9 +5,17 @@ title: Vleer
 icon: snap/gui/vleer.png
 summary: Native music player with a local library, lyrics and equalizer
 description: |
-  Play your local music with Vleer, a native music player with a folder
-  scanner, automatic metadata and artwork, lyrics, ReplayGain and a
-  parametric equalizer.
+  Vleer is a native player for your local music, with a folder scanner,
+  automatic metadata and artwork, lyrics, ReplayGain and a parametric
+  equalizer.
+
+  **Getting started**
+
+  Open Vleer from your application menu and add your music folder.
+
+  **Access**
+
+  Vleer can play music from your home directory.
 license: AGPL-3.0-only
 grade: stable
 confinement: strict
