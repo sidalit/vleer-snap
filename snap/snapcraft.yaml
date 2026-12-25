@@ -1,6 +1,6 @@
 name: vleer
 base: core26
-version: '0.2.1'
+version: '0.4.1'
 title: Vleer
 icon: snap/gui/vleer.png
 summary: Native music player with a local library, lyrics and equalizer
